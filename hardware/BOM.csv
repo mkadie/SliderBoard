@@ -1,0 +1,26 @@
+Ref,Value on schematic,Package,What it does,Note
+"SLIDER, SLIDER1, SLIDER2, SLIDER3",Bourns PTA6043-2015DPB103,through-hole,"Slide potentiometer, 60 mm travel, 10 kOhm, linear taper, 15 mm lever","Wipers on A0, A1, A2, A3"
+MT1,Bourns PEC11R-4215F-S0024,through-hole,Rotary encoder with pushbutton,
+MS2,Feather socket,FEATHERWING,Adafruit Feather ESP32-S3 or ESP32-S2 for CAN; any Feather for USB-only use,
+U8,TI SN65HVD232DR,SOIC-8,3.3 V CAN transceiver,
+R14,"120 Ohm (0805W8F1200T5E)",0805,CAN termination,In circuit only with the H8 jumper fitted
+H8,2-pin header,2.54 mm,CAN termination jumper,
+D3,MMBZ15VALT1G,SOT-23,CAN line clamp,See known issues
+"C13, C14",25 pF 25 V,0805,CAN line capacitors,
+X4,2-way 5 mm screw terminal (MSTBV2),through-hole,CAN+ and CAN-,
+X2,2-way 5 mm screw terminal (MSTBV2),through-hole,External power in,See known issues before using
+U$2,HT7550-1,SOT-89,5 V regulator for X2 power,Fit U$2 or U1 and not both
+U1,RT9058-50GX,SOT-89,Alternative 5 V regulator,Do not populate (marked DNP)
+"C1, C2",0.1 uF,0805,Regulator input and output capacitors,
+"C7, C8",100 nF,0805,5 V and 3.3 V decoupling,
+ADA_LCD,10-pin header,2.54 mm,Adafruit-style SPI LCD,Fit the header that matches your display
+ALI_TOUCHSCREEN,14-pin header,2.54 mm,Generic 14-pin ILI9341 SPI touch LCD (2.8 in),Fit the header that matches your display
+"DISPLAY, DISPLAY1",4-pin header,2.54 mm,I2C OLED,The two headers have 3V3 and GND swapped: check your module
+H1,8-pin header,2.54 mm,Display and I2C signals broken out,
+BACKLIGHT,0 Ohm,0805,LCD backlight feed from 3.3 V,
+J1,Molex 503398-1892,SMD,microSD socket,
+R4,10 Ohm,0805,microSD shield to ground,
+EEPROM,24LC32,SOIC-8,I2C EEPROM,Not used by the firmware here
+RN1,1k / CAY16-331J4LF,4-resistor array,EEPROM address and write-protect pull-downs,Value and part number disagree: see known issues
+I2C_PULLUP,1k / CAY16-331J4LF,4-resistor array,I2C pull-ups,Value and part number disagree: see known issues
+ADDR1,10 Ohm,0805,EEPROM address strap,Do not populate (marked DNC)

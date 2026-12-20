@@ -1,0 +1,8 @@
+# Simple 1-channel CAN simulator: slider 1 is a 0..100 % throttle,
+# sent as 16 bits, little-endian, 0.1 % per bit, on ID 0x123.
+baud 500000
+
+signal Throttle 123 0 0 16 1 + 0.1 0 0 100 %
+
+page Throttle
+bind 0 Throttle

@@ -1,0 +1,309 @@
+VERSION ""
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: VCU BMS IVTS BENDER_ISO175 CCU TREX_BOX DASH
+
+BO_ 1313 IVT_Msg_Result_I: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Current_mA : 23|32@0- (1,0) [-2147483648|2147483647] "mA" TREX_BOX
+
+BO_ 1314 IVT_Msg_Result_U1: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Voltage_U1_mV : 23|32@0- (1,0) [-2147483648|2147483647] "mV" TREX_BOX
+
+BO_ 1315 IVT_Msg_Result_U2: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Voltage_U2_mV : 23|32@0- (1,0) [-2147483648|2147483647] "mV" TREX_BOX
+
+BO_ 1316 IVT_Msg_Result_U3: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Voltage_U3_mV : 23|32@0- (1,0) [-2147483648|2147483647] "mV" TREX_BOX
+
+BO_ 1317 IVT_Msg_Result_T: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Temperature : 23|32@0- (0.1,0) [-2147483648|2147483647] "degC" TREX_BOX
+
+BO_ 1318 IVT_Msg_Result_W: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Power_W : 23|32@0- (1,0) [-2147483648|2147483647] "W" TREX_BOX
+
+BO_ 1319 IVT_Msg_Result_As: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Charge_Counter : 23|32@0- (1,0) [-2147483648|2147483647] "As" TREX_BOX
+
+BO_ 1320 IVT_Msg_Result_Wh: 6 IVTS
+ SG_ MuxID : 7|8@0+ (1,0) [0|7] "" TREX_BOX
+ SG_ State : 15|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ MsgCounter : 11|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ IVT_Energy_Counter : 23|32@0- (1,0) [-2147483648|2147483647] "Wh" TREX_BOX
+
+BO_ 55 IMD_Info_General: 8 BENDER_ISO175
+ SG_ R_iso_corrected_kohm : 0|16@1+ (1,0) [0|65535] "kOhm" TREX_BOX
+ SG_ R_iso_status : 16|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Measurement_Counter : 24|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Warnings_and_Alarms : 32|16@1+ (1,0) [0|65535] "" TREX_BOX
+ SG_ Device_Activity : 48|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Reserved_FF : 56|8@1+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 56 IMD_Info_IsolationDetail: 8 BENDER_ISO175
+ SG_ R_iso_neg_kohm : 0|16@1+ (1,0) [0|65535] "kOhm" TREX_BOX
+ SG_ R_iso_pos_kohm : 16|16@1+ (1,0) [0|65535] "kOhm" TREX_BOX
+ SG_ R_iso_original_kohm : 32|16@1+ (1,0) [0|65535] "kOhm" TREX_BOX
+ SG_ Iso_Measurement_Counter : 48|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Iso_Quality : 56|8@1+ (1,0) [0|255] "%" TREX_BOX
+
+BO_ 57 IMD_Info_Voltage: 8 BENDER_ISO175
+ SG_ V_HV_System : 0|16@1+ (0.05,-1606.4) [-1606.4|1606.35] "V" TREX_BOX
+ SG_ V_HV_neg_to_Earth : 16|16@1+ (0.05,-1606.4) [-1606.4|1606.35] "V" TREX_BOX
+ SG_ V_HV_pos_to_Earth : 32|16@1+ (0.05,-1606.4) [-1606.4|1606.35] "V" TREX_BOX
+ SG_ V_Measurement_Counter : 48|8@1+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 58 IMD_Info_IT_System: 8 BENDER_ISO175
+ SG_ Capacity_uF_x10 : 0|16@1+ (0.1,0) [0|6553.5] "uF" TREX_BOX
+ SG_ Capacity_Counter : 16|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Unbalance_pct : 24|8@1+ (1,0) [0|100] "%" TREX_BOX
+ SG_ Unbalance_Counter : 32|8@1+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 34 IMD_Request: 8 TREX_BOX
+ SG_ Request_Index : 0|8@1+ (1,0) [0|255] "" BENDER_ISO175
+ SG_ Request_Data1 : 8|8@1+ (1,0) [0|255] "" BENDER_ISO175
+ SG_ Request_Data2 : 16|8@1+ (1,0) [0|255] "" BENDER_ISO175
+
+BO_ 35 IMD_Response: 8 BENDER_ISO175
+ SG_ Response_Index : 0|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data1 : 8|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data2 : 16|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data3 : 24|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data4 : 32|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data5 : 40|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data6 : 48|8@1+ (1,0) [0|255] "" TREX_BOX
+ SG_ Response_Data7 : 56|8@1+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 531 DCDC_CMD: 8 VCU
+ SG_ DCDC_OutputEnableCMD : 7|8@0+ (1,0) [0|255] "" CCU
+ SG_ DCDC_OutputVoltageCMD : 15|16@0+ (0.1,0) [0|6553.5] "V" CCU
+ SG_ DCDC_OutputCurrentCMD : 31|16@0+ (0.1,0) [0|6553.5] "A" CCU
+
+BO_ 609 OBC_CMD: 8 VCU
+ SG_ OBC_ControlCMD : 39|8@0+ (1,0) [0|255] "" CCU
+
+BO_ 610 OBC_CMD2: 8 VCU
+ SG_ OBC_MaxChargingVoltageCMD : 7|16@0+ (0.1,0) [0|6553.5] "V" CCU
+ SG_ OBC_MaxChargingCurrentCMD : 23|16@0+ (0.1,0) [0|6553.5] "A" CCU
+
+BO_ 787 DCDC_State: 8 CCU
+ SG_ DCDC_FaultRank : 3|2@0+ (1,0) [0|3] "" TREX_BOX
+ SG_ DCDC_OutputStatus : 7|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ DCDC_InputOverVoltageAlarm : 8|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_InputOverCurrentAlarm : 9|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_OutputOverVoltageAlarm : 10|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_OutputShortCircuitProtect : 11|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_OverTempProtect : 12|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_OutputUnderVoltageAlarm : 13|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_DowntimeAlarm : 14|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_LSCurrentSenseFault : 15|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_TempSensorFault : 16|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_CommsFault : 17|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_InternalFault : 19|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ DCDC_HVInputVoltage : 31|16@0+ (0.1,0) [0|6553.5] "V" TREX_BOX
+ SG_ DCDC_HVCurrentUsage : 47|8@0+ (0.1,0) [0|25.5] "A" TREX_BOX
+ SG_ DCDC_DTCCode : 55|8@0+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 803 DCDC_State2: 8 CCU
+ SG_ DCDC_OutputVoltage : 7|16@0+ (0.1,0) [0|6553.5] "V" TREX_BOX
+ SG_ DCDC_OutputCurrent : 23|16@0+ (0.1,0) [0|6553.5] "A" TREX_BOX
+ SG_ DCDC_MOSFET_Temp : 39|8@0+ (1,-40) [-40|215] "degC" TREX_BOX
+
+BO_ 806 OBC_State: 8 CCU
+ SG_ OBC_ChargingVoltage : 7|16@0+ (0.1,0) [0|6553.5] "V" TREX_BOX
+ SG_ OBC_ChargingCurrent : 23|16@0+ (0.1,0) [0|6553.5] "A" TREX_BOX
+ SG_ OBC_HardwareFailureStatus : 32|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_TemperatureStatus : 33|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_InputVoltageStatus : 34|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_PowerStatus : 35|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_CommsStatus : 36|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_HVBatteryConnected : 37|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ OBC_Temp : 47|8@0+ (1,-40) [-40|215] "degC" TREX_BOX
+
+BO_ 838 OBC_State2: 8 CCU
+ SG_ OBC_ACInputVoltage : 7|16@0+ (0.1,0) [0|6553.5] "V" TREX_BOX
+ SG_ OBC_ChargerCurrentLimit : 39|8@0+ (0.1,0) [0|25.5] "A" TREX_BOX
+ SG_ OBC_ChargerOutputVoltage : 47|16@0+ (0.1,0) [0|6553.5] "V" TREX_BOX
+ SG_ OBC_ChargingStatus : 59|4@0+ (1,0) [0|15] "" TREX_BOX
+ SG_ OBC_ErrorFlag : 63|4@0+ (1,0) [0|15] "" TREX_BOX
+
+BO_ 870 OBC_State3: 8 CCU
+ SG_ OBC_ACInputCurrent : 7|16@0+ (0.1,0) [0|6553.5] "A" TREX_BOX
+ SG_ OBC_DTCCode : 23|8@0+ (1,0) [0|255] "" TREX_BOX
+
+BO_ 2196807680 M100_VCU_States1: 8 VCU
+ SG_ Run_Mode_State : 9|2@0+ (1,0) [0|3] "" TREX_BOX,DASH
+ SG_ Drive_Mode_State : 13|4@0+ (1,0) [0|15] "" TREX_BOX,DASH
+ SG_ Run_Time : 23|10@0+ (1,0) [0|1023] "s" TREX_BOX,DASH
+ SG_ Stop_Command_State : 16|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+
+BO_ 2196807682 M102_VCU_States2: 8 VCU
+ SG_ VCU_12V_Input : 7|8@0+ (0.1,0) [0|25.5] "V" TREX_BOX,DASH
+ SG_ VCU_5V_Output : 13|6@0+ (0.1,0) [0|6.3] "V" TREX_BOX,DASH
+ SG_ MC1_PreChg_Cmd : 8|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ MC1_Pos_Cmd : 9|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ MC1_PreChgComplete : 23|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Idle_Mode : 28|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Creep_Mode : 29|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ SpeedMode_Allowed : 24|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ InvControl_Mode : 25|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Cool_Pump_Wake : 34|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Cool_Pump1_Cntrl : 36|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ OilPump1_On : 37|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ MC1_DCVoltageSafeState : 46|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+
+BO_ 2196807684 M104_VCU_States3: 8 VCU
+ SG_ LimMult_MC1Temp_Active : 0|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_MC1Curr_Active : 1|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Launch_Time_Active : 2|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_DriveShaft_Spd_Active : 3|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_CellVolt_Min_Active : 4|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_CellVolt_Max_Active : 5|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Batt_SOC_Active : 6|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Batt_DCL_Active : 7|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Motor1_Temp_Active : 8|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Motor1_SpdLo_Active : 9|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Pack_Current_Active : 16|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Over_rev_Active : 17|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ LimMult_Pack_Voltage_Active : 29|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+
+BO_ 2196807686 M106_DriverInputs1: 8 VCU
+ SG_ AccelPedal : 7|8@0+ (0.392157,0) [0|100] "%" TREX_BOX,DASH
+ SG_ AccelPedal1 : 15|8@0+ (0.392157,0) [0|100] "%" TREX_BOX,DASH
+ SG_ AccelPedal2 : 23|8@0+ (0.392157,0) [0|100] "%" TREX_BOX,DASH
+ SG_ Start_Switch : 32|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Ignition_Switch : 33|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+ SG_ Brake_Switch : 36|1@0+ (1,0) [0|1] "" TREX_BOX,DASH
+
+BO_ 2196807748 M144_VCU_FaultStates1: 7 VCU
+ SG_ Fault_AccPedal2_Spike : 0|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccPedal2_InputLo : 1|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccPedal2_InputHi : 2|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccPedal1_Spike : 3|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccPedal1_Input_Lo : 4|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccPedal1_Input_Hi : 5|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Acc_Power : 6|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Acc_LED : 7|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Cool_Temp1_InputLo : 8|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Cool_Temp1_InputHi : 9|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Cooling_Pump1 : 11|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Brk_Press_InputLo : 12|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Brk_Press_InputHi : 13|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Brake_Lamps : 14|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_AccelPedal_XCheck : 15|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_MC1SupplyVoltageLow : 16|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_MC1_Contactor : 17|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_IgnChgPlug_XCheck : 18|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Idle_Target : 19|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Head_Lamps : 20|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_DCVoltage_SafeLight : 21|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Regen_LeverXChk : 32|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Park_Lamps : 33|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen2_Spike : 34|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen2_InputLo : 35|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen2_InputHi : 36|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen1_Spike : 37|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen1_InputLo : 38|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Manual_Regen1_InputHi : 39|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Reverse_Lamps : 47|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Wheel_Speed_NR_Spike : 48|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Wheel_Speed_NL_Spike : 49|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Wheel_Speed_DR_Spike : 50|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Wheel_Speed_DL_Spike : 51|1@0+ (1,0) [0|1] "" TREX_BOX
+ SG_ Fault_Wheel_Speed_DD_Spike : 52|1@0+ (1,0) [0|1] "" TREX_BOX
+
+CM_ "Detroit Electric (Jay Leno Big Dog Garage) CAN3 master DBC. Combines IVT-S, Bender iso175, AEM-Holley CCU, and AEM VCU200 transmit. Bus is 500kbps. AEM 30-8401M BMS not included - it does not publish a documented public CAN message set.";
+CM_ BU_ VCU "AEM EV VCU200 - extended (29-bit) IDs, Motorola byte order.";
+CM_ BU_ BMS "AEM 30-8401M BMS Master - communicates ONLY with the VCU via proprietary frames. No documented public CAN messages. Listed here for completeness.";
+CM_ BU_ IVTS "Isabellenhutte IVT-S smart shunt - 11-bit IDs 0x521-0x528, big-endian.";
+CM_ BU_ BENDER_ISO175 "Bender ISOMETER iso175C-32-SS - 11-bit IDs 0x22/0x23/0x37-0x3A, little-endian.";
+CM_ BU_ CCU "AEM-Holley 30-8405 Combined Charging Unit - 11-bit IDs 0x213-0x366, big-endian.";
+CM_ BU_ TREX_BOX "Custom CircuitPython CAN utility - drives Classic Instruments analog gauges (0-400A, 0-100% SoC).";
+CM_ BU_ DASH "AEM CD-series dash display - acts as bus terminator.";
+CM_ BU_ IVTS "Isabellenhutte IVT-S high-precision DC current/voltage shunt sensor.";
+CM_ BU_ TREX_BOX "Custom CircuitPython CAN utility box (Mike Kadie / TSSFAA) - drives Classic Instruments gauges.";
+CM_ BO_ 1313 "IVT_Msg_Result_I (0x521) - signed 32-bit current in mA, 6-byte payload, default 100ms cycle. DB0 mux=0x00.";
+CM_ BO_ 1314 "IVT_Msg_Result_U1 (0x522) - voltage channel 1 in mV. Present only if shunt is U1 or U3 variant. DB0 mux=0x01.";
+CM_ SG_ 1313 IVT_Current_mA "Pack current. Positive = discharge depending on shunt orientation.";
+CM_ SG_ 1313 State "DB1 high nibble: bit0 OCS, bit1 out-of-range/imprecise, bit2 any-result-error, bit3 system-error.";
+CM_ SG_ 1313 MuxID "DB0 multiplex byte. 0x00=I, 0x01..0x03=U1..U3, 0x04=T, 0x05=W, 0x06=As, 0x07=Wh.";
+CM_ BU_ BENDER_ISO175 "Bender ISOMETER iso175C-32-SS - HV insulation monitor for IT systems.";
+CM_ BO_ 55 "IMD_Info_General (0x37) - cyclic 100ms broadcast. The primary message we decode.";
+CM_ BO_ 56 "IMD_Info_IsolationDetail (0x38) - off by default; enable via SET cmd index 0x79.";
+CM_ BO_ 57 "IMD_Info_Voltage (0x39) - off by default; gives HV system voltage with offset 32128*0.05V.";
+CM_ BO_ 58 "IMD_Info_IT_System (0x3A) - off by default; capacity and unbalance.";
+CM_ SG_ 55 R_iso_corrected_kohm "Insulation resistance with safety tolerance subtracted.";
+CM_ SG_ 55 Warnings_and_Alarms "Bit0 DevError, Bit1 HVPosFault, Bit2 HVNegFault, Bit3 EarthFault, Bit4 IsoAlarm, Bit5 IsoWarning, Bit6 IsoOutdated, Bit7 Unbalance, Bit8 Undervoltage, Bit9 UnsafeToStart, Bit10 EarthliftOpen.";
+CM_ BU_ CCU "AEM-Holley 30-8405 Combined Charging Unit (6.6kW OBC + 2.5kW DC-DC).";
+CM_ BU_ VCU "AEM EV Vehicle Control Unit. VCU200 in this vehicle.";
+CM_ BO_ 838 "OBC_State2 (0x346) - charging-status enum, used to drive the charging indicator lamp.";
+CM_ BO_ 806 "OBC_State (0x326) - HV battery connected flag, OBC power state.";
+CM_ SG_ 838 OBC_ChargingStatus "Drive charging lamp ON when value is in {2 (CC charging), 3 (CV charging)}.";
+CM_ SG_ 806 OBC_HVBatteryConnected "True when EV plug is connected to a charge source.";
+CM_ BU_ VCU "AEM EV VCU200 (or VCU300) - extended (29-bit) IDs in 0x2F0A000+ range, 500kbps, Motorola.";
+CM_ BU_ DASH "AEM CD-series dash display.";
+CM_ BO_ 2196807680 "M100_VCU_States1 (0x2F0A000) - VCU liveness, 100ms cycle.";
+CM_ BO_ 2196807748 "M144_VCU_FaultStates1 (0x2F0A044) - 56-bit VCU fault bitfield, 100ms cycle.";
+CM_ SG_ 2196807680 Run_Mode_State "If 0 (Off), VCU is asleep - T-Rex Box should park gauges.";
+CM_ SG_ 2196807748 Fault_DCVoltage_SafeLight "Surface to fault lamp - HV system concern.";
+CM_ SG_ 2196807748 Fault_MC1_Contactor "Surface to fault lamp - main contactor problem.";
+
+VAL_ 55 R_iso_status 252 "Estimate at startup (0xFC)" 253 "First measurement at startup (0xFD)" 254 "Normal Measure (0xFE)" 255 "SNV (0xFF)";
+VAL_ 55 Device_Activity 0 "Initialization" 1 "Normal operation" 2 "Self test";
+VAL_ 838 OBC_ChargingStatus 0 "Init" 1 "Standby" 2 "CC charging" 3 "CV charging" 4 "Charge OK" 5 "Sleep" 6 "Failure";
+VAL_ 838 OBC_ErrorFlag 2 "Over temp protect" 3 "HV over current" 4 "CAN time out" 5 "AC under voltage" 6 "AC over voltage" 8 "PFC over voltage" 9 "PFC under voltage" 10 "HV under voltage" 11 "HV over voltage";
+VAL_ 787 DCDC_OutputStatus 0 "Reserved" 1 "Init" 2 "Standby" 3 "HV Batt OK" 4 "Work" 5 "Power off" 6 "Shutdown";
+VAL_ 787 DCDC_FaultRank 0 "OK" 3 "Fault";
+VAL_ 609 OBC_ControlCMD 0 "Charging" 1 "Protect-Stopped" 2 "Heating" 3 "Charge Complete";
+VAL_ 2196807680 Run_Mode_State 0 "Off" 1 "Init" 2 "Run" 3 "Fault";
+

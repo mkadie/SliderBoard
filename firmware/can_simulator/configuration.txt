@@ -1,0 +1,60 @@
+# Generic CAN bus simulator configuration.
+# Loads the Detroit Electric CAN3 DBC and pages through its signals by name.
+# Edit on the board's CIRCUITPY; read once at boot.
+#
+# Directives:
+#   baud <bps>
+#   dbc <file.dbc>                          load signal defs from a DBC
+#   signal <name> <id_hex> <ext> <start> <len> <order> <sign> <scale> <offset> <min> <max> [unit]
+#   page <title>
+#   bind <slider 0..3> <signal> [min] [max] slider drives a signal; min/max
+#        override the physical range (DBC min/max are often the full type range)
+#   set  <signal> <physical_value>          fixed-value field on this page
+#
+# Encoder scrolls pages; button toggles CAN transmit (OFF tests bus-timeout).
+# Signals sharing a CAN id merge into one frame. Values are in DBC units.
+
+baud 500000
+dbc Detroit_Electric_CAN3.dbc
+
+# --- Gauges: drives the T-Rex Amp + SoC gauges ---
+page Gauges
+bind 0 IVT_Current_mA 0 400000          # 0..400 A (mA)        -> Amp gauge
+bind 1 IVT_Charge_Counter -108000 108000  # As; SoC = 50 + As/2160 % -> SoC gauge
+
+# --- Charging: OBC state (0x346 status + 0x326 V/I merge per id) ---
+page Charging
+bind 0 OBC_ChargingStatus 0 6           # 2=CC,3=CV light the Charge lamp
+bind 1 OBC_ChargingVoltage 0 450        # V
+bind 2 OBC_ChargingCurrent 0 30         # A
+
+# --- VCU faults (M144): any bit set lights the Fault lamp ---
+page Faults
+bind 0 Fault_MC1_Contactor 0 1
+bind 1 Fault_DCVoltage_SafeLight 0 1
+
+# --- Bender isolation (0x37): status + warnings merge into one frame ---
+page Bender
+set R_iso_status 254                    # 0xFE "Normal" so the T-Rex trusts warnings
+bind 0 R_iso_corrected_kohm 0 2000      # kOhm
+bind 3 Warnings_and_Alarms 0 1          # >=1 lights the Fault lamp
+
+# --- VCU states (M100): liveness + run/drive mode ---
+page VCU
+bind 0 Run_Mode_State 0 3
+bind 1 Drive_Mode_State 0 15
+bind 2 Run_Time 0 1023                   # s
+
+# --- DC-DC converter (CCU DCDC_State 0x313 + DCDC_State2 0x323) ---
+page DC-DC
+bind 0 DCDC_OutputVoltage 0 16           # V (12V system output)
+bind 1 DCDC_OutputCurrent 0 50           # A
+bind 2 DCDC_HVInputVoltage 0 450         # V (HV side)
+bind 3 DCDC_MOSFET_Temp -40 125          # degC
+
+# --- Driver inputs (M106, extended): pedal + switches ---
+page DriverInputs
+bind 0 AccelPedal 0 100                   # %
+bind 1 Brake_Switch 0 1
+bind 2 Ignition_Switch 0 1
+bind 3 Start_Switch 0 1

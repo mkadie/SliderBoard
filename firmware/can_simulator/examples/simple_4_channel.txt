@@ -1,0 +1,17 @@
+# Simple 4-channel CAN simulator: no DBC file needed.
+# Copy this over configuration.txt on the CIRCUITPY drive.
+# Each slider drives one byte (0..255) of a single 8-byte frame, ID 0x123.
+#
+# signal <name> <id_hex> <ext> <start> <len> <order> <sign> <scale> <offset> <min> <max> [unit]
+baud 500000
+
+signal Slider1 123 0 0  8 1 + 1 0 0 255
+signal Slider2 123 0 8  8 1 + 1 0 0 255
+signal Slider3 123 0 16 8 1 + 1 0 0 255
+signal Slider4 123 0 24 8 1 + 1 0 0 255
+
+page Simple4
+bind 0 Slider1
+bind 1 Slider2
+bind 2 Slider3
+bind 3 Slider4
