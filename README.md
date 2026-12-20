@@ -43,6 +43,8 @@ We are also considering a **modular version**, where each slider is its own piec
 
 It uses an Adafruit Feather ESP32-S2 or ESP32-S3 when it needs CAN, and any Feather when it does not.
 
+**What is not here:** the code for the Detroit Electric's dash ECU, the box this simulator was built to test. It is a different board, and it is not useful unless you are building a retro-mod of a 100-year-old car.
+
 ## Status
 
 | Part | State |
