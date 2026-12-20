@@ -11622,6 +11622,8 @@ Source: &lt;a href="http://www.bourns.com/docs/Product-Datasheets/pta.pdf"&gt; D
 <part name="X2" library="con-phoenix-500" library_urn="urn:adsk.eagle:library:175" deviceset="MSTBV2" device="" package3d_urn="urn:adsk.eagle:package:9455/1" value="power"/>
 <part name="C1" library="Resistor" deviceset="C-EU" device="C0805" value="0.1uf"/>
 <part name="C2" library="Resistor" deviceset="C-EU" device="C0805" value="0.1uf"/>
+<part name="Q1" library="PowerSwitch" deviceset="AO3401A" device=""/>
+<part name="R15" library="Resistor" deviceset="R-US_" device="R0805" value="10k"/>
 <part name="MT1" library="PEC11R-4215F-S0024" deviceset="PEC11R-4215F-S0024" device=""/>
 <part name="U$2" library="SOT89_VoltageRgulator" deviceset="HT7550-1" device="" value="HT7540-1"/>
 <part name="U$15" library="microbuilder" library_urn="urn:adsk.eagle:library:26448981" deviceset="GND" device=""/>
@@ -11652,8 +11654,6 @@ Source: &lt;a href="http://www.bourns.com/docs/Product-Datasheets/pta.pdf"&gt; D
 <part name="RN1" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-331J4LF"/>
 <part name="ADDR1" library="Tutorial - Fusion 360" deviceset="R-US" device="CHIP-0805(2012-METRIC)" package3d_urn="urn:adsk.eagle:package:16378559/5" technology="_" value="DNC - 10ohm"/>
 <part name="I2C_PULLUP" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-331J4LF"/>
-<part name="Q1" library="PowerSwitch" deviceset="AO3401A" device=""/>
-<part name="R15" library="Resistor" deviceset="R-US_" device="R0805" value="10k"/>
 </parts>
 <sheets>
 <sheet>
