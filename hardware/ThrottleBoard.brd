@@ -2332,7 +2332,7 @@ W = angled&lt;p&gt;
 <attribute name="TYPE" value="" x="-73.66" y="149.86" size="1.778" layer="27" display="off"/>
 <attribute name="VALUE" x="-64.77" y="135.295" size="1.27" layer="27" align="top-center"/>
 </element>
-<element name="RN1" library="CAY16-331J4LF" package="RESCAF80P320X160X60-8N" value="1k CAY16-331J4LF" x="-69.85" y="132.08" smashed="yes" rot="R90">
+<element name="RN1" library="CAY16-331J4LF" package="RESCAF80P320X160X60-8N" value="1k CAY16-102J4LF" x="-69.85" y="132.08" smashed="yes" rot="R90">
 <attribute name="DESCRIPTION" value=" 330 Ohm ±5% 62.5mW Power Per Element Isolated 4 Resistor Network/Array ±200ppm/°C 1206 (3216 Metric), Convex, Long Side Terminals " x="-80.01" y="123.19" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="DIGI-KEY_PART_NUMBER" value="CAY16-331J4LFTR-ND" x="-80.01" y="123.19" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="MF" value="Bourns" x="-80.01" y="123.19" size="1.778" layer="27" rot="R90" display="off"/>
@@ -2358,7 +2358,7 @@ W = angled&lt;p&gt;
 <attribute name="TYPE" value="" x="-74.93" y="156.21" size="1.778" layer="27" display="off"/>
 <attribute name="VALUE" x="-64.77" y="144.3909" size="1.27" layer="27" align="top-center"/>
 </element>
-<element name="I2C_PULLUP" library="CAY16-331J4LF" package="RESCAF80P320X160X60-8N" value="1k CAY16-331J4LF" x="-45.72" y="133.35" smashed="yes">
+<element name="I2C_PULLUP" library="CAY16-331J4LF" package="RESCAF80P320X160X60-8N" value="1k CAY16-102J4LF" x="-45.72" y="133.35" smashed="yes">
 <attribute name="DESCRIPTION" value=" 330 Ohm ±5% 62.5mW Power Per Element Isolated 4 Resistor Network/Array ±200ppm/°C 1206 (3216 Metric), Convex, Long Side Terminals " x="-45.72" y="133.35" size="1.778" layer="27" display="off"/>
 <attribute name="DIGI-KEY_PART_NUMBER" value="CAY16-331J4LFTR-ND" x="-45.72" y="133.35" size="1.778" layer="27" display="off"/>
 <attribute name="MF" value="Bourns" x="-45.72" y="133.35" size="1.778" layer="27" display="off"/>
