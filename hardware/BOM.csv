@@ -8,7 +8,7 @@ H8,2-pin header,2.54 mm,CAN termination jumper,
 D3,MMBZ15VALT1G,SOT-23,CAN line clamp,See known issues
 "C13, C14",25 pF 25 V,0805,CAN line capacitors,
 X4,2-way 5 mm screw terminal (MSTBV2),through-hole,CAN+ and CAN-,
-X2,2-way 5 mm screw terminal (MSTBV2),through-hole,External power in,See known issues before using
+X2,2-way 5 mm screw terminal (MSTBV2),through-hole,External power in,Use X2 or USB and never both
 U$2,HT7550-1,SOT-89,5 V regulator for X2 power,Fit U$2 or U1 and not both
 U1,RT9058-50GX,SOT-89,Alternative 5 V regulator,Do not populate (marked DNP)
 "C1, C2",0.1 uF,0805,Regulator input and output capacitors,

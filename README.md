@@ -55,6 +55,8 @@ It uses an Adafruit Feather ESP32-S2 or ESP32-S3 when it needs CAN, and any Feat
 | Assistive input (USB joystick, mouse or I2C) | Planned |
 | Modular sliders | An idea. Needs your input first. |
 
+**Power it from USB or from the screw terminal, never both at once.** [Details](hardware/README.md#power-usb-or-external-never-both).
+
 **This is not a medical device** and has not been tested with users. The CAN simulator is for a bench bus only, never a moving vehicle.
 
 ## Credits

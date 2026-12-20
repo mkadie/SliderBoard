@@ -32,11 +32,22 @@ Taken from the schematic netlist. It matches `firmware/can_simulator/hardware_co
 
 **Slider direction:** ground is at the display end. Push a slider towards the display and the reading goes *down*; pull it towards you and it goes up. The firmware notes say how to flip it.
 
+## Power: USB or external, never both
+
+| Powered from | Use it for |
+|---|---|
+| The Feather's USB port | Volume control, programming, and bench work next to a computer |
+| The X2 screw terminal (V+ and GND) | Running without a computer |
+
+This board was designed for one or the other. The 5 V regulator fed by X2 connects straight to the Feather's USB 5 V pin, with no diode between them. With both plugged in, the regulator and the computer's USB port drive the same wire, which can damage either one.
+
+**Unplug X2 before you connect USB**, including when you only want to change the configuration file.
+
 ## Known issues
 
 Read these before ordering a board.
 
-1. **Do not connect USB and X2 power together.** The 5 V regulator output goes straight to the Feather's USB pin, with no diode between them. Both at once ties the regulator to the computer's USB 5 V.
+1. **Power it from USB or from X2, never both.** See [Power](#power-usb-or-external-never-both).
 
 2. **Resistor arrays RN1 and I2C_PULLUP are ambiguous.** The schematic says 1k, but the part number CAY16-331J4LF is the code for 330 Ohm. 330 Ohm is too strong for I2C pull-ups. Order by value, not by that part number.
 
