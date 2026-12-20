@@ -12351,7 +12351,7 @@ Shared CS Line</text>
 <text x="91.44" y="104.14" size="1.778" layer="97">USB plugged in: gate is high, Q1 is off, X2 power is cut.
 USB unplugged: R15 pulls the gate low, Q1 is on.
 4.0 V goes to the Feather BAT pin, never to its USB pin.
-Do not fit a LiPo battery while X2 is in use.</text>
+Do not fit a LiPo battery on the Feather.</text>
 </plain>
 <instances>
 <instance part="U1" gate="G$1" x="30.48" y="88.9" smashed="yes">

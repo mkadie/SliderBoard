@@ -53,7 +53,7 @@ External power now goes to the Feather's **BAT** pin. On V1.0 it went to the USB
 Three rules for V1.1:
 
 1. **The regulator must be a 4.0 V part**, HT7540-1. The BAT pin is made for a battery of up to 4.2 V, so do not fit the old 5 V part.
-2. **Do not plug a LiPo battery into the Feather while X2 is in use.** They would share the BAT pin.
+2. **Do not plug a LiPo battery into the Feather on this board.** It shares the BAT pin with the external supply. With USB unplugged it would feed back into the regulator, even with nothing connected to X2.
 3. **Use an Adafruit Feather, or check the schematic of any other make.** The design relies on the Feather's own battery and USB power circuit.
 
 The board may restart when you unplug USB, because Q1 takes a moment to turn on.
