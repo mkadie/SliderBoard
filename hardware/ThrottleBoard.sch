@@ -11516,6 +11516,84 @@ Source: &lt;a href="http://www.bourns.com/docs/Product-Datasheets/pta.pdf"&gt; D
 </deviceset>
 </devicesets>
 </library>
+<library name="PowerSwitch">
+<description>P-channel MOSFET used to switch external power off when USB is present</description>
+<packages>
+<package name="SOT23">
+<description>SOT-23. MOSFET pins: 1 gate, 2 source, 3 drain</description>
+<rectangle x1="-0.2286" y1="0.7112" x2="0.2286" y2="1.2954" layer="51"/>
+<rectangle x1="0.7112" y1="-1.2954" x2="1.1684" y2="-0.7112" layer="51"/>
+<rectangle x1="-1.1684" y1="-1.2954" x2="-0.7112" y2="-0.7112" layer="51"/>
+<smd name="1" x="-0.95" y="-1.1" dx="1" dy="1.4" layer="1"/>
+<smd name="2" x="0.95" y="-1.1" dx="1" dy="1.4" layer="1"/>
+<smd name="3" x="0" y="1.1" dx="1" dy="1.4" layer="1"/>
+<text x="-1.905" y="1.905" size="1.27" layer="25">&gt;NAME</text>
+<text x="-1.905" y="-3.175" size="1.27" layer="27">&gt;VALUE</text>
+<wire x1="1.4224" y1="0.6604" x2="1.4224" y2="-0.6604" width="0.1524" layer="51"/>
+<wire x1="1.4224" y1="-0.6604" x2="-1.4224" y2="-0.6604" width="0.1524" layer="51"/>
+<wire x1="-1.4224" y1="-0.6604" x2="-1.4224" y2="0.6604" width="0.1524" layer="51"/>
+<wire x1="-1.4224" y1="0.6604" x2="1.4224" y2="0.6604" width="0.1524" layer="51"/>
+<wire x1="-1.4224" y1="-0.1524" x2="-1.4224" y2="0.6604" width="0.1524" layer="21"/>
+<wire x1="-1.4224" y1="0.6604" x2="-0.8636" y2="0.6604" width="0.1524" layer="21"/>
+<wire x1="1.4224" y1="0.6604" x2="1.4224" y2="-0.1524" width="0.1524" layer="21"/>
+<wire x1="0.8636" y1="0.6604" x2="1.4224" y2="0.6604" width="0.1524" layer="21"/>
+</package>
+</packages>
+<symbols>
+<symbol name="PMOS">
+<description>P-channel MOSFET with body diode</description>
+<wire x1="-2.54" y1="-1.27" x2="-1.27" y2="-1.27" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="-1.27" x2="0.635" y2="-1.27" width="0.254" layer="94"/>
+<wire x1="1.27" y1="-1.27" x2="2.54" y2="-1.27" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="-2.032" x2="2.54" y2="-2.032" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="0" y2="-2.032" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0" x2="-1.905" y2="0" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="0" x2="-1.905" y2="-1.27" width="0.254" layer="94"/>
+<wire x1="5.08" y1="0" x2="1.905" y2="0" width="0.254" layer="94"/>
+<wire x1="1.905" y1="0" x2="1.905" y2="-1.27" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.27" x2="0" y2="0" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="1.905" y2="0" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="0" x2="-1.905" y2="2.54" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="2.54" x2="1.905" y2="2.54" width="0.254" layer="94"/>
+<wire x1="1.905" y1="2.54" x2="1.905" y2="0" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="3.302" x2="-0.635" y2="1.778" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="1.778" x2="0.635" y2="2.54" width="0.254" layer="94"/>
+<wire x1="0.635" y1="2.54" x2="-0.635" y2="3.302" width="0.254" layer="94"/>
+<wire x1="0.635" y1="3.302" x2="0.635" y2="1.778" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.254" x2="-0.381" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="-0.381" y1="-0.889" x2="0.381" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="0.381" y1="-0.889" x2="0" y2="-0.254" width="0.254" layer="94"/>
+<text x="-5.08" y="6.35" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="4.064" size="1.778" layer="96">&gt;VALUE</text>
+<text x="-4.572" y="0.508" size="1.27" layer="94">D</text>
+<text x="3.556" y="0.508" size="1.27" layer="94">S</text>
+<text x="0.508" y="-4.572" size="1.27" layer="94">G</text>
+<pin name="D" x="-7.62" y="0" visible="off" length="short" direction="pas"/>
+<pin name="S" x="7.62" y="0" visible="off" length="short" direction="pas" rot="R180"/>
+<pin name="G" x="0" y="-7.62" visible="off" length="short" direction="pas" rot="R90"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="AO3401A" prefix="Q">
+<description>AO3401A, 30 V P-channel MOSFET, SOT-23, gate rated +/-12 V. LCSC C15127.</description>
+<gates>
+<gate name="G$1" symbol="PMOS" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="SOT23">
+<connects>
+<connect gate="G$1" pin="D" pad="3"/>
+<connect gate="G$1" pin="G" pad="1"/>
+<connect gate="G$1" pin="S" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
 </libraries>
 <attributes>
 </attributes>
@@ -11540,12 +11618,14 @@ Source: &lt;a href="http://www.bourns.com/docs/Product-Datasheets/pta.pdf"&gt; D
 <part name="FID3" library="adafruit" library_urn="urn:adsk.eagle:library:420" deviceset="FIDUCIAL" device="" package3d_urn="urn:adsk.eagle:package:6240632/1"/>
 <part name="DISPLAY" library="SSIRacing" deviceset="MA04-1" device=""/>
 <part name="DISPLAY1" library="SSIRacing" deviceset="MA04-1" device=""/>
-<part name="U1" library="SOT89_VoltageRgulator" deviceset="RT9058-33GX" device="" value="DNP -  RT9058-50GX"/>
+<part name="U1" library="SOT89_VoltageRgulator" deviceset="RT9058-33GX" device="" value="DNP - 4.0V ONLY"/>
 <part name="X2" library="con-phoenix-500" library_urn="urn:adsk.eagle:library:175" deviceset="MSTBV2" device="" package3d_urn="urn:adsk.eagle:package:9455/1" value="power"/>
 <part name="C1" library="Resistor" deviceset="C-EU" device="C0805" value="0.1uf"/>
 <part name="C2" library="Resistor" deviceset="C-EU" device="C0805" value="0.1uf"/>
+<part name="Q1" library="PowerSwitch" deviceset="AO3401A" device=""/>
+<part name="R15" library="Resistor" deviceset="R-US_" device="R0805" value="10k"/>
 <part name="MT1" library="PEC11R-4215F-S0024" deviceset="PEC11R-4215F-S0024" device=""/>
-<part name="U$2" library="SOT89_VoltageRgulator" deviceset="HT7550-1" device=""/>
+<part name="U$2" library="SOT89_VoltageRgulator" deviceset="HT7550-1" device="" value="HT7540-1"/>
 <part name="U$15" library="microbuilder" library_urn="urn:adsk.eagle:library:26448981" deviceset="GND" device=""/>
 <part name="U$3" library="microbuilder" library_urn="urn:adsk.eagle:library:26448981" deviceset="VDD" device=""/>
 <part name="C7" library="Resistor" deviceset="C-EU" device="C0805" value="100nf"/>
@@ -12268,6 +12348,10 @@ Shared CS Line</text>
 <sheet>
 <plain>
 <text x="53.34" y="96.52" size="1.778" layer="97">15 ma</text>
+<text x="91.44" y="104.14" size="1.778" layer="97">USB plugged in: gate is high, Q1 is off, X2 power is cut.
+USB unplugged: R15 pulls the gate low, Q1 is on.
+4.0 V goes to the Feather BAT pin, never to its USB pin.
+Do not fit a LiPo battery on the Feather.</text>
 </plain>
 <instances>
 <instance part="U1" gate="G$1" x="30.48" y="88.9" smashed="yes">
@@ -12292,6 +12376,11 @@ Shared CS Line</text>
 <instance part="U$2" gate="G$1" x="27.94" y="104.14" smashed="yes">
 <attribute name="NAME" x="22.86" y="111.76" size="1.27" layer="95" font="vector"/>
 <attribute name="VALUE" x="22.86" y="96.52" size="1.27" layer="95" font="vector"/>
+</instance>
+<instance part="Q1" gate="G$1" x="101.6" y="91.44"/>
+<instance part="R15" gate="G$1" x="101.6" y="71.12" smashed="yes" rot="R90">
+<attribute name="NAME" x="104.14" y="71.882" size="1.778" layer="95"/>
+<attribute name="VALUE" x="104.14" y="69.088" size="1.778" layer="96"/>
 </instance>
 </instances>
 <busses>
@@ -12337,9 +12426,12 @@ Shared CS Line</text>
 <wire x1="33.02" y1="106.68" x2="33.02" y2="86.36" width="0.1524" layer="91"/>
 <wire x1="33.02" y1="86.36" x2="20.32" y2="86.36" width="0.1524" layer="91"/>
 <junction x="20.32" y="86.36"/>
+<pinref part="R15" gate="G$1" pin="1"/>
+<wire x1="88.9" y1="60.96" x2="101.6" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="101.6" y1="60.96" x2="101.6" y2="66.04" width="0.1524" layer="91"/>
 </segment>
 </net>
-<net name="5V" class="0">
+<net name="EXT_4V" class="0">
 <segment>
 <label x="55.88" y="91.44" size="1.778" layer="95"/>
 <pinref part="U1" gate="G$1" pin="VOUT"/>
@@ -12351,6 +12443,26 @@ Shared CS Line</text>
 <pinref part="U$2" gate="G$1" pin="VOUT"/>
 <wire x1="40.64" y1="106.68" x2="40.64" y2="91.44" width="0.1524" layer="91"/>
 <junction x="40.64" y="91.44"/>
+<pinref part="Q1" gate="G$1" pin="D"/>
+<wire x1="88.9" y1="91.44" x2="93.98" y2="91.44" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="5V" class="0">
+<segment>
+<pinref part="Q1" gate="G$1" pin="G"/>
+<pinref part="R15" gate="G$1" pin="2"/>
+<wire x1="101.6" y1="83.82" x2="101.6" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="101.6" y1="78.74" x2="101.6" y2="76.2" width="0.1524" layer="91"/>
+<wire x1="101.6" y1="78.74" x2="121.92" y2="78.74" width="0.1524" layer="91"/>
+<junction x="101.6" y="78.74"/>
+<label x="109.22" y="78.74" size="1.778" layer="95"/>
+</segment>
+</net>
+<net name="VBAT" class="0">
+<segment>
+<pinref part="Q1" gate="G$1" pin="S"/>
+<wire x1="109.22" y1="91.44" x2="121.92" y2="91.44" width="0.1524" layer="91"/>
+<label x="111.76" y="91.44" size="1.778" layer="95"/>
 </segment>
 </net>
 </nets>
