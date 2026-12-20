@@ -45,3 +45,5 @@ Read these before ordering a board.
 4. **The two OLED headers have power and ground swapped**, so between them they fit both common pin orders. Plugging a module into the wrong one reverses its supply.
 
 5. **The HT7550-1 is a small regulator.** Check the current your Feather and backlight draw before running from X2.
+
+6. **Fusion reports one error: CAN+ and CAN- are different lengths.** It is safe to ignore. ERC and DRC on V1.0 show nothing else. The path from the CAN chip to the connector is about 12 mm on both wires. The extra length is in the branches to the terminator and protection parts, and adds about 0.1 ns at most. A bit at 1 Mbit/s lasts 1,000 ns.

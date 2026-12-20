@@ -49,11 +49,17 @@ It uses an Adafruit Feather ESP32-S2 or ESP32-S3 when it needs CAN, and any Feat
 
 | Part | State |
 |---|---|
-| Board and case | Built and used on the bench |
+| Board V1.0 and case | Built and used on the bench |
 | CAN simulator | Used on the bench to drive the Detroit Electric gauges. The message encoding also matches an independent CAN library for every signal it can bind. |
 | Volume control | Worked in 2024. The cleaned-up version here still has to be run on the board. |
 | Assistive input (USB joystick, mouse or I2C) | Planned |
-| Modular sliders | An idea. Needs your input first. |
+| Board V1.1, modular sliders | Not started. [Why we are waiting](#why-v11-is-waiting) |
+
+### Why V1.1 is waiting
+
+V1.0 works, so we are sharing it as it is. V1.1 should let the sliders be moved quickly while testing with people with special needs. A new board with the same fixed layout would not help with that, and we do not want to guess the layout before [asking the people who would use it](docs/slider-arrangement.md).
+
+Smaller fixes are being held for V1.1 so they go into one new board. The first is [a switch that cuts external power when USB is plugged in](https://github.com/mkadie/SliderBoard/pull/1). Until then, use USB or external power, never both.
 
 **This is not a medical device** and has not been tested with users. The CAN simulator is for a bench bus only, never a moving vehicle.
 
