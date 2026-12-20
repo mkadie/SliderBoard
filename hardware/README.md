@@ -37,7 +37,11 @@ Taken from the schematic netlist. It matches `firmware/can_simulator/hardware_co
 Read these before ordering a board.
 
 1. **Do not connect USB and X2 power together.** The 5 V regulator output goes straight to the Feather's USB pin, with no diode between them. Both at once ties the regulator to the computer's USB 5 V.
+
 2. **Resistor arrays RN1 and I2C_PULLUP are ambiguous.** The schematic says 1k, but the part number CAY16-331J4LF is the code for 330 Ohm. 330 Ohm is too strong for I2C pull-ups. Order by value, not by that part number.
+
 3. **D3 clamps CAN+ to CAN-, not to ground.** It is not full ESD protection. Fine on a bench; look at it again before using the board in a vehicle.
+
 4. **The two OLED headers have power and ground swapped**, so between them they fit both common pin orders. Plugging a module into the wrong one reverses its supply.
+
 5. **The HT7550-1 is a small regulator.** Check the current your Feather and backlight draw before running from X2.
