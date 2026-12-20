@@ -11571,9 +11571,9 @@ Source: &lt;a href="http://www.bourns.com/docs/Product-Datasheets/pta.pdf"&gt; D
 <part name="SLIDER3" library="PT!6043_Library" library_urn="urn:adsk.wipprod:fs.file:vf.hBY2Ca1QRNaEvKYEMHxEwA" deviceset="PTA6043-2015DPB103" device=""/>
 <part name="H1" library="SSIRacing" library_urn="urn:adsk.wipprod:fs.file:vf.9VfO3lPDToeAjO3WwJsBmg" deviceset="MA08-1" device=""/>
 <part name="EEPROM" library="IC_Memory" deviceset="AT24CM01" device="-SSHM-B" package3d_urn="urn:adsk.eagle:package:16378327/3" value="24lc32"/>
-<part name="RN1" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-331J4LF"/>
+<part name="RN1" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-102J4LF"/>
 <part name="ADDR1" library="Tutorial - Fusion 360" deviceset="R-US" device="CHIP-0805(2012-METRIC)" package3d_urn="urn:adsk.eagle:package:16378559/5" technology="_" value="DNC - 10ohm"/>
-<part name="I2C_PULLUP" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-331J4LF"/>
+<part name="I2C_PULLUP" library="CAY16-331J4LF" deviceset="CAY16-331J4LF" device="" value="1k CAY16-102J4LF"/>
 </parts>
 <sheets>
 <sheet>

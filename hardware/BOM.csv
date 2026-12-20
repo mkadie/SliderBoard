@@ -21,6 +21,6 @@ BACKLIGHT,0 Ohm,0805,LCD backlight feed from 3.3 V,
 J1,Molex 503398-1892,SMD,microSD socket,
 R4,10 Ohm,0805,microSD shield to ground,
 EEPROM,24LC32,SOIC-8,I2C EEPROM,Not used by the firmware here
-RN1,1k / CAY16-331J4LF,4-resistor array,EEPROM address and write-protect pull-downs,Value and part number disagree: see known issues
-I2C_PULLUP,1k / CAY16-331J4LF,4-resistor array,I2C pull-ups,Value and part number disagree: see known issues
+RN1,1k Bourns CAY16-102J4LF,4-resistor array,EEPROM address and write-protect pull-downs,Part number corrected: see known issues
+I2C_PULLUP,1k Bourns CAY16-102J4LF,4-resistor array,I2C pull-ups,Part number corrected: see known issues
 ADDR1,10 Ohm,0805,EEPROM address strap,Do not populate (marked DNC)

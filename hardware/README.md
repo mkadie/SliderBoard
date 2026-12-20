@@ -38,7 +38,7 @@ Read these before ordering a board.
 
 1. **Do not connect USB and X2 power together.** The 5 V regulator output goes straight to the Feather's USB pin, with no diode between them. Both at once ties the regulator to the computer's USB 5 V.
 
-2. **Resistor arrays RN1 and I2C_PULLUP are ambiguous.** The schematic says 1k, but the part number CAY16-331J4LF is the code for 330 Ohm. 330 Ohm is too strong for I2C pull-ups. Order by value, not by that part number.
+2. **Check RN1 and I2C_PULLUP on boards that are already built.** The original files said 1k but named CAY16-331J4LF, which is the 330 Ohm part. The files now name the 1k part, CAY16-102J4LF. If the array on your board is marked 331, it is 330 Ohm, which is too strong for I2C pull-ups.
 
 3. **D3 clamps CAN+ to CAN-, not to ground.** It is not full ESD protection. Fine on a bench; look at it again before using the board in a vehicle.
 
