@@ -10,7 +10,7 @@ Stands in for the other boxes on a CAN bus so you can test a receiver on the ben
 
 ## Install
 
-**Power the board from USB or from the X2 terminal, never both.** [Why](../../hardware/README.md#power-usb-or-external-never-both).
+**On a V1.0 board, power from USB or from the X2 terminal, never both.** [Why](../../hardware/README.md#power).
 
 1. Put CircuitPython 10 on an Adafruit Feather ESP32-S3. The ESP32-S2 Feather has CAN too, but check the pin names in `hardware_config.py`.
 2. Copy every `.py` file here, `configuration.txt` and `Detroit_Electric_CAN3.dbc` to the CIRCUITPY drive.

@@ -8,11 +8,13 @@ H8,2-pin header,2.54 mm,CAN termination jumper,
 D3,MMBZ15VALT1G,SOT-23,CAN line clamp,See known issues
 "C13, C14",25 pF 25 V,0805,CAN line capacitors,
 X4,2-way 5 mm screw terminal (MSTBV2),through-hole,CAN+ and CAN-,
-X2,2-way 5 mm screw terminal (MSTBV2),through-hole,External power in,Use X2 or USB and never both
-U$2,HT7550-1,SOT-89,5 V regulator for X2 power,Fit U$2 or U1 and not both
-U1,RT9058-50GX,SOT-89,Alternative 5 V regulator,Do not populate (marked DNP)
+X2,2-way 5 mm screw terminal (MSTBV2),through-hole,External power in,V1.0 boards: X2 or USB and never both
+U$2,HT7540-1,SOT-89,4.0 V regulator for X2 power,"LCSC C259491. Must be 4.0 V on V1.1 (V1.0 used HT7550-1, 5 V)"
+Q1,AO3401A,SOT-23,Switches X2 power off when USB is present,LCSC C15127. New on V1.1
+R15,10k,0805,Pulls the Q1 gate low when USB is absent,New on V1.1
+U1,DNP,SOT-89,Alternative regulator position,Do not populate. If ever used it must be a 4.0 V part
 "C1, C2",0.1 uF,0805,Regulator input and output capacitors,
-"C7, C8",100 nF,0805,5 V and 3.3 V decoupling,
+"C7, C8",100 nF,0805,USB 5 V and 3.3 V decoupling,
 ADA_LCD,10-pin header,2.54 mm,Adafruit-style SPI LCD,Fit the header that matches your display
 ALI_TOUCHSCREEN,14-pin header,2.54 mm,Generic 14-pin ILI9341 SPI touch LCD (2.8 in),Fit the header that matches your display
 "DISPLAY, DISPLAY1",4-pin header,2.54 mm,I2C OLED,The two headers have 3V3 and GND swapped: check your module

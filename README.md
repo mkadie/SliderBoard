@@ -49,13 +49,14 @@ It uses an Adafruit Feather ESP32-S2 or ESP32-S3 when it needs CAN, and any Feat
 
 | Part | State |
 |---|---|
-| Board and case | Built and used on the bench |
+| Board V1.0 and case | Built and used on the bench |
+| Board V1.1 | Design only: adds automatic USB and external power switching |
 | CAN simulator | Used on the bench to drive the Detroit Electric gauges. The message encoding also matches an independent CAN library for every signal it can bind. |
 | Volume control | Worked in 2024. The cleaned-up version here still has to be run on the board. |
 | Assistive input (USB joystick, mouse or I2C) | Planned |
 | Modular sliders | An idea. Needs your input first. |
 
-**Power it from USB or from the screw terminal, never both at once.** [Details](hardware/README.md#power-usb-or-external-never-both).
+**On V1.0 boards, power from USB or from the screw terminal, never both at once.** V1.1 adds a switch that handles it, but has not been built yet. [Details](hardware/README.md#power).
 
 **This is not a medical device** and has not been tested with users. The CAN simulator is for a bench bus only, never a moving vehicle.
 
